@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>JS</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #2c3e50;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            width: 80%;
+            max-width: 500px;
+            border-top: 5px solid #f1c40f;
+        }
+        #fact-box {
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            line-height: 1.5;
+            margin-bottom: 20px;
+            font-style: italic;
+            color: #ecf0f1;
+        }
+        .btn {
+            background: #f1c40f;
+            color: #2c3e50;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+            background: #d4ac0d;
+        }
+        #atwo {
+            position: absolute;
+            top: 550px;
+            left: 100px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2 style="color: #f1c40f;">JS Haqida Bilasizmi?</h2>
+        
+        <div id="fact-box">
+            Tugmani bosing va JavaScript sirlarini bilib oling!
+        </div>
+
+        <button class="btn" onclick="yangiMalumot()">Keyingi Ma'lumot ➔</button>
+    </div>
+
+    <script>
+        const jsFaktlari = [
+            "JavaScript 1995-yilda atigi 10 kun ichida yaratilgan!",
+            "JS dastlab 'Mocha' deb nomlangan, keyin 'LiveScript' bo'lgan.",
+            "JavaScript va Java butunlay boshqa-boshqa tillar.",
+            "Dunyodagi veb-saytlarning 98% dan ortig'i JavaScriptdan foydalanadi.",
+            "JS nafaqat brauzerda, balki Node.js orqali serverda ham ishlaydi.",
+            "JavaScript — dunyodagi eng ko'p o'rganiladigan dasturlash tili.",
+            "JSON formati JavaScript obyektlari sintaksisiga asoslangan."
+        ];
+
+        let index = 0;
+
+        function yangiMalumot() {
+            const box = document.getElementById("fact-box");
+
+            box.innerText = jsFaktlari[index];
+            
+            box.style.color = "#f1c40f";
+            setTimeout(() => { box.style.color = "#ecf0f1"; }, 300);
+
+            index = (index + 1) % jsFaktlari.length;
+        }
+    </script>
+    <a href="./js.html" id="atwo">← ortga qaytish</a>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #fff, #f1c40f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: #f1c40f;
+            border-bottom: 2px solid rgba(241, 196, 15, 0.3);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.1rem;
+            color: #e0e0e0;
+        }
+
+        mark {
+            background: #f1c40f;
+            color: #2c3e50;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        code {
+            background: #2c3e50;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            color: #2ecc71;
+        }
+
+        ul {
+            text-align: left;
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        li::before {
+            content: '⚡';
+            position: absolute;
+            left: 0;
+        }
+
+        .btn-glow {
+            margin-top: 20px;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 30px;
+            background: #f1c40f;
+            color: #2c3e50;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(241, 196, 15, 0.4);
+        }
+
+        .btn-glow:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 25px rgba(241, 196, 15, 0.7);
+        }
+        #atwo {
+            position: absolute;
+            top: 550px;
+            left: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>JavaScript</h1>
+        <h2>Vebning Yuragi</h2>
+        
+        <p>JavaScript — bu veb-sahifalarni <mark>jonlantirish</mark> uchun ishlatiladigan dasturlash tilidir. U orqali siz saytga interaktivlik va mantiq qo'shasiz.</p>
+
+        <p>Eng asosiy buyruq: <code>console.log("Salom!")</code></p>
+
+        <ul>
+            <li><b>Dinamik:</b> Sahifa yangilanmasdan o'zgaradi.</li>
+            <li><b>Keng qamrovli:</b> Ham frontend, ham backend.</li>
+            <li><b>Oson:</b> Boshlovchilar uchun qulay sintaksis.</li>
+        </ul>
+        <a href="./jstwo.html" target="_blank">
+            <button class="btn-glow" onclick="alert('JS haqida o\'rganishda davom eting!')" >Ko'proq ma'lumot</button>
+        </a>
+        <a href="./css.html" id="atwo">← ortga qaytish</a>
+    </div>
+
+</body>
+</html>

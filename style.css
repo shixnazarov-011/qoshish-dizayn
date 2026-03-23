@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    color: chocolate;
+}
+
+body { 
+    font-family: sans-serif; 
+    line-height: 1.6; 
+    margin: 20px; 
+    color: #333; 
+}
+
+header { 
+    background: #f4f4f4;
+    padding: 10px; 
+    text-align: center; 
+}
+
+.container { 
+    max-width: 800px;
+    margin: auto; 
+}
+
+h4 {
+    padding-top: 30px;
+}
+
+h5 {
+    color: aqua;
+    padding-top: 30px;
+}
+
+#h_five {
+    color: blue;
+    padding-top: 30px;
+}
+
+#h_url {
+    color: red;
+    padding-top: 30px;
+}
+
+#h_last {
+    color: yellowgreen;
+    padding-top: 30px;
+}
